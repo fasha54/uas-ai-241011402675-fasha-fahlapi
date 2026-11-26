@@ -2,17 +2,29 @@
 
 **Sistem Pakar Identifikasi Gangguan Sepeda Kayuh Menggunakan Forward Chaining dan Backward Chaining**
 
-Fasha Fahlapi · NIM 241011402675 · Kelas 05TPLP013
+Proyek Tugas Akhir / Ujian Akhir Semester (UAS) Mata Kuliah Kecerdasan Buatan  
+Program Studi Teknik Informatika · Universitas Pamulang
 
-## Menjalankan
+- **Nama Mahasiswa:** Fasha Fahlapi
+- **NIM:** 241011402675
+- **Kelas:** 05TPLP013
+- **Live Demo Web:** [http://velocek.infinityfreeapp.com](http://velocek.infinityfreeapp.com)
+- **Repositori GitHub:** [https://github.com/fasha54/uas-ai-241011402675-fasha-fahlapi](https://github.com/fasha54/uas-ai-241011402675-fasha-fahlapi)
 
-Aplikasi memakai PHP native 8+ dan Apache XAMPP. Seluruh kode, gaya, ilustrasi, serta basis pengetahuan tersedia lokal.
+---
+
+## Cara Menjalankan
+
+### 1. Akses Langsung (Live Demo)
+Aplikasi sudah di-deploy secara publik dan dapat langsung diakses melalui browser:  
+👉 **[http://velocek.infinityfreeapp.com](http://velocek.infinityfreeapp.com)**
+
+### 2. Menjalankan di Komputer Lokal (XAMPP)
+Aplikasi memakai PHP native 8+ dan Apache XAMPP. Seluruh kode, gaya, ilustrasi, serta basis pengetahuan tersedia lokal tanpa ketergantungan database eksternal.
 
 1. Salin folder `velocek` ke `htdocs` pada instalasi XAMPP.
 2. Jalankan Apache melalui XAMPP Control Panel.
-3. Buka [Velo Cek](http://localhost/velocek/).
-
-Pada komputer pengembangan, folder aplikasi terpasang di `D:\File Software\Xampp\htdocs\velocek`. Folder sumber ada di workspace mata kuliah.
+3. Buka [http://localhost/velocek/](http://localhost/velocek/).
 
 ## Dua mode pemeriksaan
 
