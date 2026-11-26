@@ -1,0 +1,786 @@
+{
+    "executed_at": "2026-11-25T09:39:15+07:00",
+    "php": "8.2.12",
+    "scenarios": 38,
+    "state_combinations": 992,
+    "failed": 0,
+    "cases": [
+        {
+            "name": "BC mulai dari tujuan rantai",
+            "input": {
+                "goal": "K02",
+                "answers": []
+            },
+            "expected": [
+                "pending",
+                "G05",
+                []
+            ],
+            "actual": [
+                "pending",
+                "G05",
+                []
+            ],
+            "passed": true,
+            "analysis": "Tujuan K02 diperluas melalui R06 dan R05 menuju gejala pertama."
+        },
+        {
+            "name": "BC meminta bukti yang kurang",
+            "input": {
+                "goal": "K02",
+                "answers": {
+                    "G05": "yes"
+                }
+            },
+            "expected": [
+                "pending",
+                "G06",
+                []
+            ],
+            "actual": [
+                "pending",
+                "G06",
+                []
+            ],
+            "passed": true,
+            "analysis": "Bukti G05 sudah ada, sehingga hanya G06 yang ditanyakan."
+        },
+        {
+            "name": "BC rantai didukung",
+            "input": {
+                "goal": "K02",
+                "answers": {
+                    "G05": "yes",
+                    "G06": "yes"
+                }
+            },
+            "expected": [
+                "supported",
+                null,
+                [
+                    "K02"
+                ]
+            ],
+            "actual": [
+                "supported",
+                null,
+                [
+                    "K02"
+                ]
+            ],
+            "passed": true,
+            "analysis": "Kedua syarat mendukung F03 dan K02. FC menghasilkan indikasi yang sama."
+        },
+        {
+            "name": "Jawaban Tidak menggugurkan syarat",
+            "input": {
+                "goal": "K02",
+                "answers": {
+                    "G05": "no"
+                }
+            },
+            "expected": [
+                "rejected",
+                null,
+                []
+            ],
+            "actual": [
+                "rejected",
+                null,
+                []
+            ],
+            "passed": true,
+            "analysis": "G05 wajib bagi satu-satunya jalur K02, sehingga pertanyaan lain tidak diperlukan."
+        },
+        {
+            "name": "Belum tahu tetap membuka jalur",
+            "input": {
+                "goal": "K02",
+                "answers": {
+                    "G05": "unknown"
+                }
+            },
+            "expected": [
+                "pending",
+                "G06",
+                []
+            ],
+            "actual": [
+                "pending",
+                "G06",
+                []
+            ],
+            "passed": true,
+            "analysis": "G05 tetap belum diketahui, sedangkan G06 masih dapat ditanyakan."
+        },
+        {
+            "name": "Tidak mengulang pertanyaan Belum tahu",
+            "input": {
+                "goal": "K02",
+                "answers": {
+                    "G05": "unknown",
+                    "G06": "yes"
+                }
+            },
+            "expected": [
+                "pending",
+                null,
+                []
+            ],
+            "actual": [
+                "pending",
+                null,
+                []
+            ],
+            "passed": true,
+            "analysis": "Status pending dipertahankan. Pengguna dapat memperbarui G05 pada editor jawaban."
+        },
+        {
+            "name": "Berpindah ke alternatif kebocoran",
+            "input": {
+                "goal": "K01",
+                "answers": {
+                    "G01": "no",
+                    "G02": "yes"
+                }
+            },
+            "expected": [
+                "pending",
+                "G03",
+                []
+            ],
+            "actual": [
+                "pending",
+                "G03",
+                []
+            ],
+            "passed": true,
+            "analysis": "Jalur R01 ditutup, jalur R03 meminta bukti katup."
+        },
+        {
+            "name": "Alternatif katup mendukung tujuan",
+            "input": {
+                "goal": "K01",
+                "answers": {
+                    "G01": "no",
+                    "G02": "yes",
+                    "G03": "yes"
+                }
+            },
+            "expected": [
+                "supported",
+                null,
+                [
+                    "K01"
+                ]
+            ],
+            "actual": [
+                "supported",
+                null,
+                [
+                    "K01"
+                ]
+            ],
+            "passed": true,
+            "analysis": "Satu jalur alternatif yang terpenuhi cukup mendukung K01."
+        },
+        {
+            "name": "Syarat bersama menutup dua jalur",
+            "input": {
+                "goal": "K01",
+                "answers": {
+                    "G02": "no"
+                }
+            },
+            "expected": [
+                "rejected",
+                null,
+                []
+            ],
+            "actual": [
+                "rejected",
+                null,
+                []
+            ],
+            "passed": true,
+            "analysis": "R01 dan R03 sama-sama memerlukan G02."
+        },
+        {
+            "name": "Alternatif setelah bukti gigi belum tahu",
+            "input": {
+                "goal": "K04",
+                "answers": {
+                    "G07": "yes",
+                    "G11": "yes",
+                    "G12": "unknown"
+                }
+            },
+            "expected": [
+                "pending",
+                "G13",
+                []
+            ],
+            "actual": [
+                "pending",
+                "G13",
+                []
+            ],
+            "passed": true,
+            "analysis": "Sistem menanyakan kabel melalui jalur R11."
+        },
+        {
+            "name": "Alternatif kabel mendukung tujuan",
+            "input": {
+                "goal": "K04",
+                "answers": {
+                    "G07": "yes",
+                    "G11": "yes",
+                    "G12": "no",
+                    "G13": "yes"
+                }
+            },
+            "expected": [
+                "supported",
+                null,
+                [
+                    "K04"
+                ]
+            ],
+            "actual": [
+                "supported",
+                null,
+                [
+                    "K04"
+                ]
+            ],
+            "passed": true,
+            "analysis": "Jalur R11\/R12 tetap berhasil walaupun R09 tidak terpenuhi."
+        },
+        {
+            "name": "Dua bukti gigi belum tahu",
+            "input": {
+                "goal": "K04",
+                "answers": {
+                    "G07": "yes",
+                    "G11": "yes",
+                    "G12": "unknown",
+                    "G13": "unknown"
+                }
+            },
+            "expected": [
+                "pending",
+                null,
+                []
+            ],
+            "actual": [
+                "pending",
+                null,
+                []
+            ],
+            "passed": true,
+            "analysis": "Sistem menunggu pengamatan, tanpa memaksakan indikasi."
+        },
+        {
+            "name": "Pelek terdukung",
+            "input": {
+                "goal": "K05",
+                "answers": {
+                    "G14": "yes",
+                    "G15": "yes"
+                }
+            },
+            "expected": [
+                "supported",
+                null,
+                [
+                    "K05"
+                ]
+            ],
+            "actual": [
+                "supported",
+                null,
+                [
+                    "K05"
+                ]
+            ],
+            "passed": true,
+            "analysis": "BC dan FC memakai jalur pelek yang sama."
+        },
+        {
+            "name": "Rem terdukung",
+            "input": {
+                "goal": "K03",
+                "answers": {
+                    "G08": "yes",
+                    "G09": "yes"
+                }
+            },
+            "expected": [
+                "supported",
+                null,
+                [
+                    "K03"
+                ]
+            ],
+            "actual": [
+                "supported",
+                null,
+                [
+                    "K03"
+                ]
+            ],
+            "passed": true,
+            "analysis": "Bukti gesekan dan kontak kampas memenuhi aturan."
+        },
+        {
+            "name": "Beberapa indikasi dari fakta bersama",
+            "input": {
+                "goal": "K02",
+                "answers": {
+                    "G05": "yes",
+                    "G06": "yes",
+                    "G08": "yes",
+                    "G09": "yes"
+                }
+            },
+            "expected": [
+                "supported",
+                null,
+                [
+                    "K02",
+                    "K03"
+                ]
+            ],
+            "actual": [
+                "supported",
+                null,
+                [
+                    "K02",
+                    "K03"
+                ]
+            ],
+            "passed": true,
+            "analysis": "Konsultasi terarah tetap menampilkan seluruh indikasi FC yang didukung."
+        },
+        {
+            "name": "Pasangan pengamatan bertentangan",
+            "input": {
+                "goal": "K02",
+                "answers": {
+                    "G06": "yes",
+                    "G07": "yes"
+                }
+            },
+            "expected": [
+                "invalid",
+                null,
+                []
+            ],
+            "actual": [
+                "invalid",
+                null,
+                []
+            ],
+            "passed": true,
+            "analysis": "Validasi menghentikan penalaran sebelum bukti yang bertentangan digunakan."
+        },
+        {
+            "name": "Fakta antara ditolak sebagai jawaban",
+            "input": {
+                "goal": "K02",
+                "answers": {
+                    "F03": "yes"
+                }
+            },
+            "expected": [
+                "invalid",
+                null,
+                []
+            ],
+            "actual": [
+                "invalid",
+                null,
+                []
+            ],
+            "passed": true,
+            "analysis": "Pengguna hanya boleh memasukkan pengamatan G."
+        },
+        {
+            "name": "Nilai jawaban asing",
+            "input": {
+                "goal": "K02",
+                "answers": {
+                    "G05": "mungkin"
+                }
+            },
+            "expected": [
+                "invalid",
+                null,
+                []
+            ],
+            "actual": [
+                "invalid",
+                null,
+                []
+            ],
+            "passed": true,
+            "analysis": "Tiga nilai jawaban dibatasi secara eksplisit."
+        },
+        {
+            "name": "Tujuan asing",
+            "input": {
+                "goal": "K99",
+                "answers": []
+            },
+            "expected": [
+                "invalid",
+                null,
+                []
+            ],
+            "actual": [
+                "invalid",
+                null,
+                []
+            ],
+            "passed": true,
+            "analysis": "Dugaan wajib berasal dari lima kategori yang tersedia."
+        },
+        {
+            "name": "Dugaan rantai ditutup oleh pengamatan rantai terpasang",
+            "input": {
+                "goal": "K02",
+                "answers": {
+                    "G07": "yes"
+                }
+            },
+            "expected": [
+                "rejected",
+                null,
+                []
+            ],
+            "actual": [
+                "rejected",
+                null,
+                []
+            ],
+            "passed": true,
+            "analysis": "G06 bertentangan dengan G07 yang telah diamati. Pertanyaan yang mustahil dilewati."
+        },
+        {
+            "name": "Dugaan gigi ditutup oleh rantai lepas",
+            "input": {
+                "goal": "K04",
+                "answers": {
+                    "G06": "yes"
+                }
+            },
+            "expected": [
+                "rejected",
+                null,
+                []
+            ],
+            "actual": [
+                "rejected",
+                null,
+                []
+            ],
+            "passed": true,
+            "analysis": "Semua jalur gigi memerlukan G07, sedangkan G06 sudah diamati."
+        },
+        {
+            "name": "Tekanan stabil menutup jalur kebocoran",
+            "input": {
+                "goal": "K01",
+                "answers": {
+                    "G04": "yes"
+                }
+            },
+            "expected": [
+                "rejected",
+                null,
+                []
+            ],
+            "actual": [
+                "rejected",
+                null,
+                []
+            ],
+            "passed": true,
+            "analysis": "Semua jalur memerlukan G02 yang bertentangan dengan G04."
+        },
+        {
+            "name": "Celah kampas menutup jalur gesekan kontak",
+            "input": {
+                "goal": "K03",
+                "answers": {
+                    "G10": "yes"
+                }
+            },
+            "expected": [
+                "rejected",
+                null,
+                []
+            ],
+            "actual": [
+                "rejected",
+                null,
+                []
+            ],
+            "passed": true,
+            "analysis": "Sistem menggunakan konflik pengamatan pada roda dan pemeriksaan yang sama."
+        },
+        {
+            "name": "Pelek stabil menutup jalur pelek menyimpang",
+            "input": {
+                "goal": "K05",
+                "answers": {
+                    "G16": "yes"
+                }
+            },
+            "expected": [
+                "rejected",
+                null,
+                []
+            ],
+            "actual": [
+                "rejected",
+                null,
+                []
+            ],
+            "passed": true,
+            "analysis": "G14 dan G15 tidak perlu ditanyakan karena bertentangan dengan G16."
+        },
+        {
+            "name": "Perpindahan lancar menutup jalur gangguan gigi",
+            "input": {
+                "goal": "K04",
+                "answers": {
+                    "G17": "yes"
+                }
+            },
+            "expected": [
+                "rejected",
+                null,
+                []
+            ],
+            "actual": [
+                "rejected",
+                null,
+                []
+            ],
+            "passed": true,
+            "analysis": "G11 merupakan syarat bersama yang bertentangan dengan G17."
+        },
+        {
+            "name": "Konsistensi seluruh kombinasi keadaan",
+            "input": {
+                "combinations": 992
+            },
+            "expected": [],
+            "actual": [],
+            "passed": true,
+            "analysis": "Status BC dibandingkan dengan closure FC pada fakta pasti dan kemungkinan fakta yang konsisten, termasuk pengamatan penghalang lintas dugaan."
+        },
+        {
+            "name": "Transfer fakta FC ke BC",
+            "input": {
+                "facts": [
+                    "G05"
+                ]
+            },
+            "expected": {
+                "G05": "yes"
+            },
+            "actual": {
+                "G05": "yes"
+            },
+            "passed": true,
+            "analysis": "Gejala yang sudah diketahui tidak ditanyakan ulang."
+        },
+        {
+            "name": "Jawaban memperbarui lembar kerja",
+            "input": {
+                "question": "G06",
+                "answer": "yes"
+            },
+            "expected": [
+                303,
+                1,
+                "supported"
+            ],
+            "actual": [
+                303,
+                1,
+                "supported"
+            ],
+            "passed": true,
+            "analysis": "Satu jawaban valid menaikkan versi lembar dan menghitung pembuktian kembali."
+        },
+        {
+            "name": "Kirim ulang jawaban lama ditolak",
+            "input": {
+                "version": 0
+            },
+            "expected": [
+                409,
+                {
+                    "id": "fbe0356cde6c854e592a772a",
+                    "version": 1,
+                    "goal": "K02",
+                    "answers": {
+                        "G05": "yes",
+                        "G06": "yes"
+                    }
+                }
+            ],
+            "actual": [
+                409,
+                {
+                    "id": "fbe0356cde6c854e592a772a",
+                    "version": 1,
+                    "goal": "K02",
+                    "answers": {
+                        "G05": "yes",
+                        "G06": "yes"
+                    }
+                }
+            ],
+            "passed": true,
+            "analysis": "Versi yang usang tidak boleh mengubah konsultasi baru."
+        },
+        {
+            "name": "Pertanyaan palsu ditolak",
+            "input": {
+                "question": "G08"
+            },
+            "expected": [
+                409,
+                {
+                    "id": "fbe0356cde6c854e592a772a",
+                    "version": 0,
+                    "goal": "K02",
+                    "answers": {
+                        "G05": "yes"
+                    }
+                }
+            ],
+            "actual": [
+                409,
+                {
+                    "id": "fbe0356cde6c854e592a772a",
+                    "version": 0,
+                    "goal": "K02",
+                    "answers": {
+                        "G05": "yes"
+                    }
+                }
+            ],
+            "passed": true,
+            "analysis": "Pertanyaan harus sama dengan hasil engine pada state saat ini."
+        },
+        {
+            "name": "Jawaban kosong tidak menyimpan perubahan",
+            "input": {
+                "answer": ""
+            },
+            "expected": [
+                422,
+                {
+                    "id": "fbe0356cde6c854e592a772a",
+                    "version": 0,
+                    "goal": "K02",
+                    "answers": {
+                        "G05": "yes"
+                    }
+                }
+            ],
+            "actual": [
+                422,
+                {
+                    "id": "fbe0356cde6c854e592a772a",
+                    "version": 0,
+                    "goal": "K02",
+                    "answers": {
+                        "G05": "yes"
+                    }
+                }
+            ],
+            "passed": true,
+            "analysis": "State tetap utuh ketika validasi gagal."
+        },
+        {
+            "name": "Koreksi pengamatan menghitung ulang hasil",
+            "input": {
+                "G05": "no"
+            },
+            "expected": [
+                303,
+                "rejected",
+                []
+            ],
+            "actual": [
+                303,
+                "rejected",
+                []
+            ],
+            "passed": true,
+            "analysis": "Kesimpulan lama hilang ketika fakta pendukung dikoreksi."
+        },
+        {
+            "name": "Ulang konsultasi",
+            "input": {
+                "action": "reset"
+            },
+            "expected": [
+                303,
+                null
+            ],
+            "actual": [
+                303,
+                null
+            ],
+            "passed": true,
+            "analysis": "Pengguna dapat memilih dugaan baru dari awal."
+        },
+        {
+            "name": "Definisi gejala dan kesimpulan lengkap",
+            "input": [],
+            "expected": [],
+            "actual": [],
+            "passed": true,
+            "analysis": "Semua kelompok, label, dan saran kesimpulan terdefinisi."
+        },
+        {
+            "name": "Referensi aturan dan sumber konsisten",
+            "input": [],
+            "expected": [],
+            "actual": [],
+            "passed": true,
+            "analysis": "ID unik, semua syarat memiliki definisi, dan rujukan setiap aturan tersedia."
+        },
+        {
+            "name": "Graf aturan lengkap dan tanpa siklus",
+            "input": [],
+            "expected": [],
+            "actual": [],
+            "passed": true,
+            "analysis": "Setiap fakta antara dan kesimpulan dapat ditelusuri ke pengamatan tanpa putaran rekursi."
+        },
+        {
+            "name": "Jalur pembuktian bebas syarat bertentangan",
+            "input": [],
+            "expected": [],
+            "actual": [],
+            "passed": true,
+            "analysis": "Setiap kombinasi syarat yang menuju kesimpulan diperiksa terhadap pasangan konflik."
+        },
+        {
+            "name": "Seluruh aturan terjangkau oleh input sah",
+            "input": [],
+            "expected": [],
+            "actual": [],
+            "passed": true,
+            "analysis": "Seluruh 14 aturan memiliki pengamatan konsisten yang dapat mengaktifkannya."
+        }
+    ]
+}

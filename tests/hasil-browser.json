@@ -1,0 +1,212 @@
+{
+  "executed_at": "2026-11-11T15:49:54.225Z",
+  "browser": "Chrome headless lokal",
+  "scenarios": 26,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "index.php pada 320px",
+      "passed": true,
+      "actual": {
+        "width": 320,
+        "document": 320,
+        "brokenImages": 0
+      }
+    },
+    {
+      "name": "konsultasi.php pada 320px",
+      "passed": true,
+      "actual": {
+        "width": 320,
+        "document": 320,
+        "brokenImages": 0
+      }
+    },
+    {
+      "name": "aturan.php pada 320px",
+      "passed": true,
+      "actual": {
+        "width": 320,
+        "document": 320,
+        "brokenImages": 0
+      }
+    },
+    {
+      "name": "index.php pada 360px",
+      "passed": true,
+      "actual": {
+        "width": 360,
+        "document": 360,
+        "brokenImages": 0
+      }
+    },
+    {
+      "name": "konsultasi.php pada 360px",
+      "passed": true,
+      "actual": {
+        "width": 360,
+        "document": 360,
+        "brokenImages": 0
+      }
+    },
+    {
+      "name": "aturan.php pada 360px",
+      "passed": true,
+      "actual": {
+        "width": 360,
+        "document": 360,
+        "brokenImages": 0
+      }
+    },
+    {
+      "name": "index.php pada 390px",
+      "passed": true,
+      "actual": {
+        "width": 390,
+        "document": 390,
+        "brokenImages": 0
+      }
+    },
+    {
+      "name": "konsultasi.php pada 390px",
+      "passed": true,
+      "actual": {
+        "width": 390,
+        "document": 390,
+        "brokenImages": 0
+      }
+    },
+    {
+      "name": "aturan.php pada 390px",
+      "passed": true,
+      "actual": {
+        "width": 390,
+        "document": 390,
+        "brokenImages": 0
+      }
+    },
+    {
+      "name": "index.php pada 768px",
+      "passed": true,
+      "actual": {
+        "width": 768,
+        "document": 768,
+        "brokenImages": 0
+      }
+    },
+    {
+      "name": "konsultasi.php pada 768px",
+      "passed": true,
+      "actual": {
+        "width": 768,
+        "document": 768,
+        "brokenImages": 0
+      }
+    },
+    {
+      "name": "aturan.php pada 768px",
+      "passed": true,
+      "actual": {
+        "width": 768,
+        "document": 768,
+        "brokenImages": 0
+      }
+    },
+    {
+      "name": "index.php pada 1024px",
+      "passed": true,
+      "actual": {
+        "width": 1024,
+        "document": 1024,
+        "brokenImages": 0
+      }
+    },
+    {
+      "name": "konsultasi.php pada 1024px",
+      "passed": true,
+      "actual": {
+        "width": 1024,
+        "document": 1024,
+        "brokenImages": 0
+      }
+    },
+    {
+      "name": "aturan.php pada 1024px",
+      "passed": true,
+      "actual": {
+        "width": 1024,
+        "document": 1009,
+        "brokenImages": 0
+      }
+    },
+    {
+      "name": "index.php pada 1440px",
+      "passed": true,
+      "actual": {
+        "width": 1440,
+        "document": 1425,
+        "brokenImages": 0
+      }
+    },
+    {
+      "name": "konsultasi.php pada 1440px",
+      "passed": true,
+      "actual": {
+        "width": 1440,
+        "document": 1425,
+        "brokenImages": 0
+      }
+    },
+    {
+      "name": "aturan.php pada 1440px",
+      "passed": true,
+      "actual": {
+        "width": 1440,
+        "document": 1425,
+        "brokenImages": 0
+      }
+    },
+    {
+      "name": "Konsultasi rantai dapat diselesaikan dengan keyboard",
+      "passed": true
+    },
+    {
+      "name": "Hasil dan pohon pembuktian pada 390px",
+      "passed": true,
+      "actual": {
+        "width": 390,
+        "document": 390,
+        "brokenImages": 0
+      }
+    },
+    {
+      "name": "Koreksi pengamatan dengan keyboard menghitung ulang hasil",
+      "passed": true
+    },
+    {
+      "name": "Peta zona, penghitung, dan transfer fakta antar mode berjalan",
+      "passed": true
+    },
+    {
+      "name": "Belum tahu tetap terbuka tanpa pengulangan pertanyaan",
+      "passed": true
+    },
+    {
+      "name": "Jalur bertentangan ditutup dengan alasan yang terlihat",
+      "passed": true
+    },
+    {
+      "name": "Pohon jalur bertentangan pada 320px",
+      "passed": true,
+      "actual": {
+        "width": 320,
+        "document": 320,
+        "brokenImages": 0
+      }
+    },
+    {
+      "name": "Halaman berjalan tanpa exception JavaScript dan aset eksternal",
+      "passed": true
+    }
+  ]
+}

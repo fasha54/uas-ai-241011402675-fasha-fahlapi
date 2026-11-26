@@ -1,0 +1,163 @@
+{
+  "executed_at": "2026-11-11T15:49:15.853Z",
+  "base": "http://localhost/velocek/",
+  "scenarios": 31,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Beranda Velo Cek dan token formulir",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Buku aturan dua metode",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Forward Chaining menghasilkan dua indikasi",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Input FC kosong ditolak",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Konflik FC ditolak",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "POST BC tanpa token ditolak",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Kode tujuan palsu ditolak",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "BC mulai tanpa fakta dan menanyakan G05",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Jawaban Ya meneruskan ke G06",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "BC membuktikan rantai dan menyelaraskan FC",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Form lama tidak mengubah hasil baru",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Koreksi jawaban menggugurkan hasil lama",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Belum tahu tetap pending dan tidak ditanyakan ulang",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "BC berpindah ke jalur kabel setelah jawaban belum tahu",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Pengamatan bertentangan ditolak tanpa menyimpan jawaban",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Pertanyaan yang dimanipulasi ditolak",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Sesi pengunjung terpisah",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Mulai ulang konsultasi",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Aset lokal assets/velo.css",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Aset lokal assets/uas.css",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Aset lokal assets/cek.js",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Aset lokal assets/sepeda.svg",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Runner logika menolak eksekusi web",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Masukan tidak valid Tujuan array",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Masukan tidak valid Fakta bersarang",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Masukan tidak valid Tindakan array",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Masukan tidak valid Jawaban array",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Masukan tidak valid Versi array",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Masukan tidak valid ID lembar asing",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Masukan tidak valid Gejala dengan HTML",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    },
+    {
+      "name": "Dua kiriman serentak diproses satu kali",
+      "passed": true,
+      "actual": "Sesuai harapan"
+    }
+  ]
+}

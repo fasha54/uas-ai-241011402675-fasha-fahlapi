@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 395" fill="none">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" stroke="#546364" stroke-opacity=".36"/>
+    </pattern>
+    <g id="wheel">
+      <circle r="107" stroke="#eceddf" stroke-width="8"/>
+      <circle r="98" stroke="#839190" stroke-width="2"/>
+      <circle r="92" stroke="#596667"/>
+      <path d="M0-96V96M-96 0H96M-68-68L68 68M-68 68L68-68M-37-89L37 89M-89-37L89 37M-89 37L89-37M-37 89L37-89" stroke="#839190" stroke-width="1"/>
+      <circle r="10" fill="#263334" stroke="#d8f64d" stroke-width="3"/>
+    </g>
+  </defs>
+  <path d="M0 0h720v395H0z" fill="url(#grid)"/>
+  <path d="M34 30H686V362H34zM34 248h652M174 30v332m374-332v332" stroke="#617070" stroke-dasharray="4 7"/>
+  <path d="M54 362h612M174 373v-22m374 22v-22" stroke="#8a9997"/>
+  <path d="m185 358-11 4 11 4m352-8 11 4-11 4" stroke="#8a9997"/>
+  <use href="#wheel" x="174" y="248"/>
+  <use href="#wheel" x="548" y="248"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="m174 248 115-111 49 133-164-22Zm115-111 169-16 16 44-136 105m136-105 74 83m-90-127-14-35 42-22 37 1c19 1 22 30 5 35l-19 3" stroke="#111b1b" stroke-width="16"/>
+    <path d="m174 248 115-111 49 133-164-22Zm115-111 169-16 16 44-136 105m136-105 74 83" stroke="#e9563d" stroke-width="11"/>
+    <path d="m174 248 115-111 49 133m-49-133 169-16m16 44 74 83" stroke="#f18a68" stroke-width="2"/>
+    <path d="m458 121-14-35 42-22 37 1c19 1 22 30 5 35l-19 3M289 137l-15-43m-24-3h62" stroke="#e6e9dd" stroke-width="7"/>
+    <path d="M242 87q18-7 45-4l29 5-2 8h-66z" fill="#d8f64d" stroke="#263334" stroke-width="2"/>
+    <path d="M165 230l176 12m-166 19 166 35" stroke="#b0bcac" stroke-width="3" stroke-dasharray="4 3"/>
+    <circle cx="338" cy="270" r="31" fill="#263334" stroke="#d8f64d" stroke-width="4"/>
+    <circle cx="338" cy="270" r="23" stroke="#7b8d77" stroke-width="2"/>
+    <path d="m338 270 27 32h23m-52-32-26-24h-20" stroke="#e6e9dd" stroke-width="6"/>
+    <circle cx="174" cy="248" r="19" stroke="#d8f64d" stroke-width="3"/>
+    <circle cx="548" cy="248" r="22" stroke="#d8f64d" stroke-width="2" stroke-dasharray="4 4"/>
+    <path d="m176 261 12 25h14m-29-25-5 23 20 9" stroke="#e6e9dd" stroke-width="4"/>
+    <path d="M489 69c-58 12-51 28-36 62 30 60 71 69 81 107M492 74c-81 14-103 49-177 74l-120 117" stroke="#a6b3a2" stroke-width="2"/>
+  </g>
+  <g stroke="#d8f64d" stroke-width="1.25">
+    <path d="m622 312 35 23h18M362 297v41h32M557 233l38-104h33M181 287l-54 37H90M108 178l-37-45H51"/>
+    <circle cx="622" cy="312" r="3" fill="#d8f64d"/><circle cx="362" cy="297" r="3" fill="#d8f64d"/>
+    <circle cx="557" cy="233" r="3" fill="#d8f64d"/><circle cx="181" cy="287" r="3" fill="#d8f64d"/>
+    <circle cx="108" cy="178" r="3" fill="#d8f64d"/>
+  </g>
+  <g fill="#d8f64d">
+    <path d="M651 323h34v24h-34zM394 326h34v24h-34zM628 117h34v24h-34zM56 312h34v24H56zM34 121h34v24H34z"/>
+  </g>
+  <g fill="#202b2b" font-family="Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle">
+    <text x="668" y="340">01</text><text x="411" y="343">02</text><text x="645" y="134">03</text>
+    <text x="73" y="329">04</text><text x="51" y="138">05</text>
+  </g>
+  <text x="360" y="382" fill="#9daca5" font-family="Consolas, monospace" font-size="10" text-anchor="middle" letter-spacing="3">SKEMA PEMERIKSAAN / TANPA SKALA</text>
+</svg>
