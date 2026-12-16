@@ -5,10 +5,7 @@
 Proyek Tugas Akhir / Ujian Akhir Semester (UAS) Mata Kuliah Kecerdasan Buatan  
 Program Studi Teknik Informatika · Universitas Pamulang
 
-- **Nama Mahasiswa:** Fasha Fahlapi
-- **NIM:** 241011402675
-- **Kelas:** 05TPLP013
-- **Live Demo Web:** [http://velocek.infinityfreeapp.com](http://velocek.infinityfreeapp.com)
+- **Live Demo Web:** [https://velocek.infinityfreeapp.com](https://velocek.infinityfreeapp.com)
 - **Repositori GitHub:** [https://github.com/fasha54/uas-ai-241011402675-fasha-fahlapi](https://github.com/fasha54/uas-ai-241011402675-fasha-fahlapi)
 
 ---

@@ -2,8 +2,6 @@
 
 Tanggal audit 11 November 2026.
 
-Pemilik proyek Fasha Fahlapi, NIM 241011402675, kelas 05TPLP013.
-
 ## Kesimpulan produk
 
 Versi aplikasi memenuhi persyaratan teknis minimum kategori Sistem Pakar pada dokumen penugasan UAS yang tersedia di folder Aturan. Penilaian ini mencocokkan implementasi dan bukti pengujian dengan persyaratan tertulis. Angka nilai dosen tidak ditetapkan dalam audit.
